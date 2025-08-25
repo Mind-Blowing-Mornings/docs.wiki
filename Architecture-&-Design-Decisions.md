@@ -1,0 +1,2 @@
+Modules like user management, role and permissions, seller etc. are designed as stand alone services. They can either be micro services to start with or a monolithic back-end server, where features are separated into demarcated modules, which at a later point can be separated and deployed as micro services.
+![alt](https://github.com/Mind-Blowing-Mornings/docs/blob/main/z2025/backend/wiki/Services.png)
