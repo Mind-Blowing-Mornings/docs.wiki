@@ -6,5 +6,5 @@ Authorization is the process of defining and controlling what an authenticated u
 Role Based Access Control or RBAC in short is security control that limits the access to a system based on the roles of an authenticated user, granting granular permissions based on roles rather than individual user identities. This minimizes the effort of user management for a System.
 ![alt](https://github.com/Mind-Blowing-Mornings/docs/blob/main/z2025/backend/wiki/Authorization.drawio.png)
 
-Single Sign On (SSO) [TBD]
+### Single Sign On (SSO) [TBD]
 Enterprise users ( a seller for example) might want to use their Directory for authentication, may not want user credentials stored in an external system.
