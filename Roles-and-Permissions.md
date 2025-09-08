@@ -1,5 +1,5 @@
 ### Predefined Roles
-The following are predefined roles and permissions(Subjected to revisions)
+The following are predefined roles and permissions(Subjected to revisions). Granular permissions will be documented, current version stops at checking the role assignments for authorizing a user action.
 | **Roles**| **Permissions**|
 | :------- | -------- |
 | Super Admin | Permission1 | 
