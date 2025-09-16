@@ -4,4 +4,4 @@
 3. MongoDB as database
 
 ### Tools
-1. 
+1. VSCode(Preferred) or any editor that supports NodeJS
