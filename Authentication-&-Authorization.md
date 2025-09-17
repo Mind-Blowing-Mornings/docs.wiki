@@ -8,3 +8,4 @@ Role Based Access Control or RBAC in short is security control that limits the a
 
 ### Single Sign On (SSO) [TBD]
 Enterprise users ( a seller for example) might want to use their Directory for authentication, may not want user credentials stored in an external system.
+[17 Sep 2025] SSO through Social (Google/FB etc.) will be supported, the implementation relies on JWT token, access token & refresh token mechanism, hopefully this will make it easier to integrate with the SSO of sellers.
