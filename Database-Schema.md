@@ -1,0 +1,2 @@
+### The tenantId is used to segregate data for an enterprise user. The data fields are incomplete at this point
+![alt](https://github.com/Mind-Blowing-Mornings/docs/blob/main/z2025/backend/wiki/db/dbschema.png)
